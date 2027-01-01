@@ -1,6 +1,6 @@
 # Approved 2.0 publication procedure
 
-Repository: `sourceHarris/islamAi` (the old `d3xture/islamAi` remote redirects here).
+Repository: `huzaifaharis/hidayah` (formerly `sourceHarris/islamAi` and `d3xture/islamAi`; old URLs redirect here).
 Verified GitHub default branch: `main`, at
 `07b59996c1ddc47f97f8d387619a6fa62999e13b`.
 Release work branch: `release/hidayah-2.0`. The user approved committing and

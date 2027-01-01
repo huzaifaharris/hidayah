@@ -4,11 +4,11 @@ Audit date: 5 November 2026, Asia/Karachi. Project version: 1.0.0.
 
 **Current status after repairs, 5 November 2026:** chat generation uses Groq `openai/gpt-oss-120b`. Subsequent behavioral repairs restrict RAG bypass to complete greetings, rewrite search queries and render canonical source quotations. The original audit below records the pre-repair commit and failures; those historical findings are preserved. See sections 18–19 for changes and HTTP evidence.
 
-Repository: [sourceHarris/islamAi](https://github.com/sourceHarris/islamAi).
+Repository: [huzaifaharis/hidayah](https://github.com/huzaifaharis/hidayah).
 Inspected local commit and remote HEAD: `07b59996c1ddc47f97f8d387619a6fa62999e13b`.
 Commit subject: “Expand dataset to 18k+ records, implement language auto-detection, and enrich chatbot UI rendering”.
 
-The local tracked checkout was clean before this audit, and its commit matched `git ls-remote https://github.com/sourceHarris/islamAi.git HEAD`. No pull, reset, dependency upgrade or application-code change was necessary. The local origin uses the older `d3xture/islamAi` SSH URL; the comparison above used the URL provided for this audit. New documentation and diagnostic scripts were added by this audit. Their results must not be described as historical experiments performed during original development.
+The local tracked checkout was clean before this audit, and its commit matched `git ls-remote https://github.com/huzaifaharis/hidayah.git HEAD`. No pull, reset, dependency upgrade or application-code change was necessary. The local origin uses the older `d3xture/islamAi` SSH URL; the comparison above used the URL provided for this audit. New documentation and diagnostic scripts were added by this audit. Their results must not be described as historical experiments performed during original development.
 
 ## 1. Executive description for a degree report
 
@@ -479,7 +479,7 @@ For a viva, explain that retrieval selects source evidence, the pretrained class
 
 ## 16. Source and evidence hierarchy
 
-Application behavior in this report is based primarily on the checked-out code at the commit above. Remote files were inspected through the GitHub connector and compared with the local revision. Public code references can be pinned to [the audited commit](https://github.com/sourceHarris/islamAi/tree/07b59996c1ddc47f97f8d387619a6fa62999e13b). Model and distance explanations use the linked upstream model cards/FAISS documentation. Ingestion URLs are provenance configured by the script, not a claim that every source was fetched successfully during this audit.
+Application behavior in this report is based primarily on the checked-out code at the commit above. Remote files were inspected through the GitHub connector and compared with the local revision. Public code references can be pinned to [the audited commit](https://github.com/huzaifaharis/hidayah/tree/07b59996c1ddc47f97f8d387619a6fa62999e13b). Model and distance explanations use the linked upstream model cards/FAISS documentation. Ingestion URLs are provenance configured by the script, not a claim that every source was fetched successfully during this audit.
 
 Keep the raw JSON evidence with any submitted results. Distinguish original implementation, audit-time diagnostics and proposed future evaluation. That separation makes the project description both technically substantial and academically defensible.
 
