@@ -66,7 +66,7 @@ recorded in `package-lock.json`; backend dependencies are in
 `backend/requirements.txt`.
 
 ```powershell
-git clone https://github.com/sourceHarris/hidayah.git
+git clone https://github.com/huzaifaharis/hidayah.git
 cd hidayah
 npm.cmd ci
 python -m venv venv
